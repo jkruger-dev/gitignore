@@ -1,0 +1,19 @@
+index-teste.html
+
+# Arquivo gitignore para react gerado no site: https://www.toptal.com/developers/gitignore/ #
+
+### react ###
+.DS_*
+*.log
+logs
+**/*.backup.*
+**/*.back.*
+
+node_modules
+bower_components
+
+*.sublime*
+
+psd
+thumb
+sketch
